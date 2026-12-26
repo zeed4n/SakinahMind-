@@ -1,0 +1,7 @@
+{
+  "appId": "id.sakinahmind.app",
+  "appName": "SakinahMind",
+  "webDir": "www",
+  "backgroundColor": "#2F5B40",
+  "plugins": { "SystemBars": { "insetsHandling": "css" } }
+}
